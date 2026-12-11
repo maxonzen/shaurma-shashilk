@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню и Заказ — Шаурма Шашлык Тольятти</title>
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+
+  <header class="sign-header">
+    <div class="bulbs-row"></div>
+    <div class="header-inner">
+      <a href="index.html" class="brand-box">
+        <div class="brand-part">
+          <span class="brand-sub">сочный</span>
+          <span class="brand-main">ШАШЛЫК</span>
+        </div>
+        <div class="neon-v"></div>
+        <div class="brand-part">
+          <span class="brand-sub">вкусная</span>
+          <span class="brand-main">ШАУРМА</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="menu.html" class="nav-link active">Меню и Заказ</a>
+        <a href="contacts.html" class="nav-link">Контакты и Визитка</a>
+      </nav>
+
+      <div class="header-phone">
+        <a href="tel:+79033319911" class="phone-btn">+7 (903) 331-99-11</a>
+        <a href="#cart-section" class="cart-badge-btn">Корзина: <span class="cart-count">0</span></a>
+      </div>
+    </div>
+    <div class="bulbs-row"></div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Меню и быстрый заказ</h1>
+    <p class="section-subtitle">Выберите блюда — чек заказа моментально уйдёт на кухню</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterMenu('all', this)">Всё меню</button>
+      <button class="filter-btn" onclick="filterMenu('shaurma', this)">Шаурма</button>
+      <button class="filter-btn" onclick="filterMenu('addons', this)">Добавки</button>
+      <button class="filter-btn" onclick="filterMenu('shashlik', this)">Шашлык на углях</button>
+    </div>
+
+    <div class="menu-layout">
+      <div>
+        <div class="menu-board" data-category="shaurma">
+          <div class="board-header">ШАУРМА</div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В ТОЛСТОМ</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">300 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в толстом', 300)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В ТОЛСТОМ <span>сырном</span></div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">300 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в толстом сырном', 300)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В ТОЛСТОМ <span>мал.</span></div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">150 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в толстом мал.', 150)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В ТОНКОМ <span>сырном</span></div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">300 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в тонком сырном', 300)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В ТОНКОМ</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">300 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в тонком', 300)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В ТОНКОМ <span>мал.</span></div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">200 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в тонком мал.', 200)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">В БАГЕТЕ</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">250 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма в багете', 250)">+ Взять</button>
+            </div>
+          </div>
+
+          <div class="menu-row">
+            <div class="menu-item-name">ШАУРМА НА ТАРЕЛКЕ</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">350 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шаурма на тарелке', 350)">+ Взять</button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-board" data-category="addons">
+          <div class="board-header">ДОБАВКИ В ШАУРМУ</div>
+          <div class="menu-row">
+            <div class="menu-item-name">Сыр</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">40 ₽</span>
+              <button class="add-btn" onclick="addToCart('Добавка: Сыр', 40)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Солёный огурец</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">30 ₽</span>
+              <button class="add-btn" onclick="addToCart('Добавка: Солёный огурец', 30)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Халапеньо</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">40 ₽</span>
+              <button class="add-btn" onclick="addToCart('Добавка: Халапеньо', 40)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Соус чили</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">30 ₽</span>
+              <button class="add-btn" onclick="addToCart('Добавка: Соус чили', 30)">+ Взять</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-board" data-category="shashlik">
+          <div class="board-header">ШАШЛЫК НА УГЛЯХ</div>
+          <div class="menu-row">
+            <div class="menu-item-name">Свиная шейка</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">250 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Свиная шейка', 250)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Свинина стейк</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">250 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Свинина стейк', 250)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Говядина</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">350 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Говядина', 350)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Баранина</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">350 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Баранина', 350)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Куриное филе</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">250 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Куриное филе', 250)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Сердечки куриные</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">200 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Сердечки куриные', 200)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Ножки куриные</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">200 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Ножки куриные', 200)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Крылышки</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">200 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Крылышки', 200)">+ Взять</button>
+            </div>
+          </div>
+          <div class="menu-row">
+            <div class="menu-item-name">Бедро</div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">250 ₽</span>
+              <button class="add-btn" onclick="addToCart('Шашлык: Бедро', 250)">+ Взять</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="cart-box" id="cart-section">
+        <h3>Ваш заказ</h3>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-total">
+          <span>Итого:</span>
+          <span id="cart-total-sum">0 ₽</span>
+        </div>
+        <select id="order-type" class="order-input">
+          <option value="Самовывоз без очереди">Самовывоз без очереди</option>
+          <option value="Нужен звонок оператора">Перезвоните мне для уточнения</option>
+        </select>
+        <input type="tel" id="client-phone" class="order-input" placeholder="Ваш телефон для связи (+7...)" required>
+        <input type="text" id="order-comment" class="order-input" placeholder="К какому времени приготовить? (например: через 15 мин)">
+        <div class="order-buttons">
+          <button id="send-max-btn" class="btn btn-yellow" onclick="sendMaxBotOrder()">Отправить заказ на кухню</button>
+          <a href="tel:+79033319911" class="btn btn-orange">Позвонить: +7 (903) 331-99-11</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="mobile-cart-bar">
+    <div>
+      <span style="font-size:13px; color:var(--text-muted);">Заказ (<span class="cart-count">0</span>):</span><br>
+      <strong class="mobile-sum" style="color:var(--yellow); font-size:18px;">0 ₽</strong>
+    </div>
+    <a href="#cart-section" class="btn btn-yellow" style="padding:10px 18px;">К корзине</a>
+  </div>
+
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-card">
+      <div style="font-size:44px; margin-bottom:10px;">✅</div>
+      <h3>Чек <span id="modal-order-num">№1000</span> принят!</h3>
+      <p>Сумма заказа: <strong id="modal-order-sum" style="color:var(--yellow);">0 ₽</strong>.<br>Мы уже передали чек на кухню. Если нужно уточнить детали — звоните: +7 (903) 331-99-11</p>
+      <button class="btn btn-yellow" style="width:100%;" onclick="closeSuccessModal()">Отлично</button>
+    </div>
+  </div>
+
+  <footer>
+    «Шаурма Шашлык» • г. Тольятти • Предзаказ по телефону: +7 (903) 331-99-11
+  </footer>
+
+  <script src="script.js?v=14"></script>
+</body>
+</html>

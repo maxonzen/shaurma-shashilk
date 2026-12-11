@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шаурма Шашлык — Тольятти | Заказ без очереди</title>
+  <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+
+  <header class="sign-header">
+    <div class="bulbs-row"></div>
+    <div class="header-inner">
+      <a href="index.html" class="brand-box">
+        <div class="brand-part">
+          <span class="brand-sub">сочный</span>
+          <span class="brand-main">ШАШЛЫК</span>
+        </div>
+        <div class="neon-v"></div>
+        <div class="brand-part">
+          <span class="brand-sub">вкусная</span>
+          <span class="brand-main">ШАУРМА</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <a href="menu.html" class="nav-link">Меню и Заказ</a>
+        <a href="contacts.html" class="nav-link">Контакты и Визитка</a>
+      </nav>
+
+      <div class="header-phone">
+        <a href="tel:+79033319911" class="phone-btn">+7 (903) 331-99-11</a>
+        <a href="menu.html" class="cart-badge-btn">Корзина: <span class="cart-count">0</span></a>
+      </div>
+    </div>
+    <div class="bulbs-row"></div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="hero-tag">Тольятти • Готовим на живых углях</span>
+        <h1>Сочный <span>шашлык</span> и горячая <span>шаурма</span> к вашему приезду</h1>
+        <p>Больше не нужно стоять в очереди у киоска. Соберите заказ на сайте за 30 секунд и отправьте прямо на кухню — чек сразу попадёт повару, а вы заберёте всё горячим.</p>
+        <div class="hero-actions">
+          <a href="menu.html" class="btn btn-yellow">Открыть меню и заказать</a>
+          <a href="tel:+79033319911" class="btn btn-outline">Позвонить: +7 (903) 331-99-11</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Почему выбирают нас:</h3>
+        <ul class="hero-list">
+          <li>Настоящий мангал на дровах и углях прямо при вас</li>
+          <li>8 вариантов шаурмы: в толстом, тонком, сырном лаваше, в багете и на тарелке</li>
+          <li>Свежее мясо: свиная шейка, стейк, говядина, баранина, курица</li>
+          <li>Быстрый предзаказ без очереди по номеру с визитки</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Выберите блюда</h3>
+        <p style="color:var(--text-muted); font-size:14px;">Откройте меню, добавьте шаурму, соусы или шашлык в корзину.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Отправьте чек</h3>
+        <p style="color:var(--text-muted); font-size:14px;">Укажите телефон и время приезда — заказ сразу упадёт на кухню.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Заберите горячим</h3>
+        <p style="color:var(--text-muted); font-size:14px;">Подходите к назначенному времени и забирайте без ожидания в очереди.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Хиты меню</h2>
+    <p class="section-subtitle">Самые популярные позиции наших гостей в Тольятти</p>
+
+    <div class="grid-3">
+      <div class="food-card">
+        <div>
+          <span class="food-badge">Хит продаж</span>
+          <div class="food-title">Шаурма в тонком сырном</div>
+          <p class="food-desc">Сочное мясо, свежие овощи и фирменный соус в ароматном сырном лаваше.</p>
+        </div>
+        <div class="food-bottom">
+          <span class="food-price">300 ₽</span>
+          <button class="add-btn" onclick="addToCart('Шаурма в тонком сырном', 300)">+ В заказ</button>
+        </div>
+      </div>
+
+      <div class="food-card">
+        <div>
+          <span class="food-badge">Сытный выбор</span>
+          <div class="food-title">Шаурма в толстом лаваше</div>
+          <p class="food-desc">Пышная лепёшка, много мяса с вертела, хрустящие овощи и фирменный соус.</p>
+        </div>
+        <div class="food-bottom">
+          <span class="food-price">300 ₽</span>
+          <button class="add-btn" onclick="addToCart('Шаурма в толстом лаваше', 300)">+ В заказ</button>
+        </div>
+      </div>
+
+      <div class="food-card">
+        <div>
+          <span class="food-badge">Максимум вкуса</span>
+          <div class="food-title">Шаурма на тарелке</div>
+          <p class="food-desc">Большая порция мяса, овощей, соуса и лаваша с подачей на тарелке.</p>
+        </div>
+        <div class="food-bottom">
+          <span class="food-price">350 ₽</span>
+          <button class="add-btn" onclick="addToCart('Шаурма на тарелке', 350)">+ В заказ</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="mobile-cart-bar">
+    <div>
+      <span style="font-size:13px; color:var(--text-muted);">В корзине (<span class="cart-count">0</span>):</span><br>
+      <strong class="mobile-sum" style="color:var(--yellow); font-size:18px;">0 ₽</strong>
+    </div>
+    <a href="menu.html" class="btn btn-yellow" style="padding:10px 18px;">Оформить заказ</a>
+  </div>
+
+  <footer>
+    «Шаурма Шашлык» • г. Тольятти • Предзаказ по телефону: +7 (903) 331-99-11
+  </footer>
+
+  <script src="script.js?v=10"></script>
+</body>
+</html>
